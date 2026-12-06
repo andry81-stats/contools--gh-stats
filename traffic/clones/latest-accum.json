@@ -1,19 +1,10 @@
 {
-  "timestamp" : "2026-12-05T06:23:42Z",
-  "count_outdated" : 18143,
-  "uniques_outdated" : 7808,
-  "count" : 18355,
-  "uniques" : 7922,
+  "timestamp" : "2026-12-06T06:09:12Z",
+  "count_outdated" : 18149,
+  "uniques_outdated" : 7812,
+  "count" : 18375,
+  "uniques" : 7934,
   "clones" : [
-    {
-      "timestamp": "2026-11-21T00:00:00Z",
-      "count": 6,
-      "count_minmax": [ 6, 6 ],
-      "count_decinc": [ 0, 6 ],
-      "uniques": 4,
-      "uniques_minmax": [ 4, 4 ],
-      "uniques_decinc": [ 0, 4 ]
-    },
     {
       "timestamp": "2026-11-22T00:00:00Z",
       "count": 3,
@@ -130,6 +121,15 @@
       "uniques": 8,
       "uniques_minmax": [ 8, 8 ],
       "uniques_decinc": [ 0, 8 ]
+    },
+    {
+      "timestamp": "2026-12-05T00:00:00Z",
+      "count": 20,
+      "count_minmax": [ 20, 20 ],
+      "count_decinc": [ 0, 20 ],
+      "uniques": 12,
+      "uniques_minmax": [ 12, 12 ],
+      "uniques_decinc": [ 0, 12 ]
     }
   ]
 }
