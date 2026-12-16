@@ -1,28 +1,10 @@
 {
-  "timestamp" : "2026-12-15T09:33:01Z",
-  "count_outdated" : 7273,
-  "uniques_outdated" : 1849,
-  "count" : 7336,
-  "uniques" : 1908,
+  "timestamp" : "2026-12-16T20:49:02Z",
+  "count_outdated" : 7282,
+  "uniques_outdated" : 1857,
+  "count" : 7345,
+  "uniques" : 1915,
   "views" : [
-    {
-      "timestamp": "2026-11-30T00:00:00Z",
-      "count": 5,
-      "count_minmax": [ 5, 5 ],
-      "count_decinc": [ 0, 5 ],
-      "uniques": 5,
-      "uniques_minmax": [ 5, 5 ],
-      "uniques_decinc": [ 0, 5 ]
-    },
-    {
-      "timestamp": "2026-12-01T00:00:00Z",
-      "count": 4,
-      "count_minmax": [ 4, 4 ],
-      "count_decinc": [ 0, 4 ],
-      "uniques": 3,
-      "uniques_minmax": [ 3, 3 ],
-      "uniques_decinc": [ 0, 3 ]
-    },
     {
       "timestamp": "2026-12-02T00:00:00Z",
       "count": 5,
@@ -130,6 +112,24 @@
       "uniques": 1,
       "uniques_minmax": [ 1, 1 ],
       "uniques_decinc": [ 0, 1 ]
+    },
+    {
+      "timestamp": "2026-12-14T00:00:00Z",
+      "count": 4,
+      "count_minmax": [ 4, 4 ],
+      "count_decinc": [ 0, 4 ],
+      "uniques": 4,
+      "uniques_minmax": [ 4, 4 ],
+      "uniques_decinc": [ 0, 4 ]
+    },
+    {
+      "timestamp": "2026-12-15T00:00:00Z",
+      "count": 5,
+      "count_minmax": [ 5, 5 ],
+      "count_decinc": [ 0, 5 ],
+      "uniques": 3,
+      "uniques_minmax": [ 3, 3 ],
+      "uniques_decinc": [ 0, 3 ]
     }
   ]
 }
