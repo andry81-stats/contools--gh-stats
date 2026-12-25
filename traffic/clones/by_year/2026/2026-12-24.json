@@ -1,0 +1,9 @@
+{
+  "timestamp" : "2026-12-25T18:24:12Z",
+  "count" : 540,
+  "count_minmax" : [ 540, 540 ],
+  "count_decinc" : [ -0, +540 ],
+  "uniques" : 4,
+  "uniques_minmax" : [ 4, 4 ],
+  "uniques_decinc" : [ -0, +4 ]
+}
